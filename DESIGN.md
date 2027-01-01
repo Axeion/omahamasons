@@ -1,4 +1,4 @@
-# Mizpah Lodge #302 — Design System
+# Mizpah Lodge No. 302 — Design System
 **omahamasons.com** · Omaha, Nebraska · Est. 1919
 
 > A century-old Masonic lodge. Dark, dignified, and community-rooted. Deep navy backgrounds with warm gold accents, serif heritage typography paired with clean sans-serif body text — authoritative without being cold, historic without being stale.
@@ -132,7 +132,7 @@ Alegreya is used exclusively for headings and display text — it carries the hi
 ```
 Background: --bg-dark (#070f17)
 Border-bottom: 3px solid --accent (gold)
-Logo: left-aligned image (images/header_miz.png), height 50px
+Logo: left-aligned image (images/mizpah-name-on-dark.svg), height 46px
 Nav links: Roboto 0.9rem 500, --text, uppercase, letter-spacing 0.5px
 Active/hover link: color --accent, background rgba(255,255,255,0.05)
 Donate button: solid gold fill (#c8972e), dark text, border-radius 3px
@@ -478,7 +478,7 @@ Mailchimp embed in `index.html`. POST to Mailchimp list-manage URL. Includes hon
 Use this block when prompting Claude Code to build or modify pages for this site:
 
 ```yaml
-# Mizpah Lodge #302 — omahamasons.com
+# Mizpah Lodge No. 302 — omahamasons.com
 
 ## Identity
 Masonic lodge, Omaha Nebraska, founded 1919.

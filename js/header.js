@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <img src="images/header_miz.png" alt="Mizpah Lodge No. 302 A.F. &amp; A.M." class="logo-img" width="228" height="75">
+        <img src="images/mizpah-name-on-dark.svg" alt="Mizpah Lodge No. 302 A.F. &amp; A.M." class="logo-img" width="224" height="46">
       </a>
 
       <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="mainNav" aria-expanded="false" onclick="toggleNav()">

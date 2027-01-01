@@ -1,4 +1,4 @@
-# Design Reference — Mizpah Lodge #302
+# Design Reference — Mizpah Lodge No. 302
 
 Dark, dignified, community-rooted. Deep navy backgrounds, warm gold accents, serif display type paired with clean sans-serif body text.
 

@@ -99,11 +99,12 @@ img {
     display: flex;
     align-items: center;
     gap: 12px;
+    min-height: 75px;
     text-decoration: none;
 }
 
 .logo-img {
-    height: 75px;
+    height: 46px;
     width: auto;
 }
 
