@@ -1,5 +1,5 @@
 /**
- * next-meeting.js — Mizpah Lodge #302
+ * next-meeting.js — Mizpah Lodge No. 302
  *
  * Computes the next stated meeting (first Wednesday of the month,
  * dinner 6:30 PM, meeting 7:00 PM Central) and provides:
@@ -14,11 +14,11 @@
  */
 (function () {
   var TZ = 'America/Chicago';
-  var LODGE_NAME = 'Mizpah Lodge #302';
+  var LODGE_NAME = 'Mizpah Lodge No. 302';
   var EVENT_NAME = LODGE_NAME + ' Stated Meeting & Dinner';
   var LOCATION = '1124 South 48th Street, Omaha, NE 68106';
   var DESCRIPTION =
-    'Monthly stated meeting of Mizpah Lodge #302 A.F. & A.M. ' +
+    'Monthly stated meeting of Mizpah Lodge No. 302 A.F. & A.M. ' +
     'Dinner at 6:30 PM (all Masons, families, and guests welcome — RSVP at ' +
     'https://omahamasons.com/rsvp.html), stated meeting at 7:00 PM.';
 
@@ -167,7 +167,7 @@
       },
       organizer: {
         '@type': 'Organization',
-        name: 'Mizpah Lodge #302 A.F. & A.M.',
+        name: 'Mizpah Lodge No. 302 A.F. & A.M.',
         url: 'https://omahamasons.com',
       },
       isAccessibleForFree: true,

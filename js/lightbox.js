@@ -1,5 +1,5 @@
 /**
- * lightbox.js — Mizpah Lodge #302
+ * lightbox.js — Mizpah Lodge No. 302
  *
  * Provides:
  *   - Home page slideshow (#home-slideshow) that auto-rotates every 15 s
@@ -20,11 +20,11 @@
   var GALLERY_IMAGES = [
     {
       src: 'images/lightbox/officers-group.jpg',
-      caption: 'Mizpah Lodge #302 Officers',
+      caption: 'Mizpah Lodge No. 302 Officers',
     },
     {
       src: 'images/lightbox/mizpahglgroup.jpg',
-      caption: 'Members of Mizpah Lodge #302',
+      caption: 'Members of Mizpah Lodge No. 302',
     },
     {
       src: 'images/lightbox/futcherdedication.jpg',
